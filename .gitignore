@@ -6,3 +6,18 @@
 
 # 本地全量打包（Release 资产有在线版）
 *.zip
+
+# 抓书会话（含账号 Cookie，安全兜底）
+**/state.json
+work/zlib-rev/.cdp/
+
+# 解密工作目录与原始加密文件备份（仅本地留档，不入库）
+_decrypt/
+_decrypted/
+_originals_locked/
+
+# 独立项目 / 抓取与 OCR 工作区（体积大或含 node_modules，不入库）
+TATAbox/
+work/
+.ocr-work/
+_ocr*.py
